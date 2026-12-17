@@ -7,7 +7,13 @@ authors = [
     { name = "rahulmandal9825", email = "rahulmandalzzz123@gmail.com" }
 ]
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.10.9",
+    "mlflow>=3.18.2",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.7.2",
+]
 
 [project.scripts]
 demo = "demo:main"
